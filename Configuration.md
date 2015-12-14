@@ -38,5 +38,3 @@ You can set many parameters within _rovio.info_. A short description is provided
 * PoseUpdate - ***: parameters used if additional external pose measurements are provided, e.g. can be used for fusing GPS measurements
 
 Note: if for some reason the info file is not correct rovio will generate a new info file and output a warning. For instance if you employ more than two camera the standard _rovio.info_ will not work anymore and you will have to add the proper number of cameras to it.
-
-## Other Parameters
