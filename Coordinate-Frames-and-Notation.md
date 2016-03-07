@@ -6,7 +6,7 @@ Rovio makes use of various coordinate frames:
 * V: Reference body coordinate frame if external pose measurements are employed
 * I: Reference inertial coordinate frame if external pose measurements are employed
 
-An overview is given in the following drawing (courtesy to Bharat Tak)
+An overview is given in the following drawing (courtesy of Bharat Tak)
 ![](https://cloud.githubusercontent.com/assets/3105122/11783183/051546d6-a276-11e5-9819-bfea8ca3ca58.png)
 
 ## Notation
