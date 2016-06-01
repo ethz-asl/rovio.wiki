@@ -34,6 +34,7 @@ You can set many parameters within _rovio.info_. A short description is provided
 * ImgUpdate - UpdateNoise - int: covariance used for the photometric error
 * ImgUpdate - initCovFeature_0: initial covariance of the distance parameter
 * ImgUpdate - initDepth: initial distance parameter guess of a feature
+* ImgUpdate - penaltyDistance: increase to 100 for outdoor environment to avoid clustering of feature around horizon
 * Prediction - PredictionNoise - ***: prediction noise employed by EKF, should be adapted to the IMU specification
 * PoseUpdate - ***: parameters used if additional external pose measurements are provided, e.g. can be used for fusing GPS measurements
 
