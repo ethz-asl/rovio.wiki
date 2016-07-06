@@ -10,5 +10,5 @@ An overview is given in the following drawing (courtesy of Bharat Tak)
 ![](https://cloud.githubusercontent.com/assets/3105122/11783183/051546d6-a276-11e5-9819-bfea8ca3ca58.png)
 
 ## Notation
-* qAB: represents the quaternion rotating a vector from coordinate frame B to A, JPL-convention
+* qAB: represents the quaternion rotating a vector from coordinate frame B to A, Hamilton-convention
 * ArAB: represents the coordinate of a vector from A to B expressed in coordinate frame A
