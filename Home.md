@@ -2,3 +2,4 @@
 * [[Configuration]]
 * [[Timing]]
 * [[Tuning computational costs]]
+* [[Divergence]]
