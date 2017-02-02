@@ -3,4 +3,4 @@
 * [[Timing]]
 * [[Tuning computational costs]]
 * [[Divergence]]
-* [Hardware Time Synchronization (by greymfm)](http://grauonline.de/wordpress/?page_id=1951)
+* [Hardware Time Synchronization (- greymfm)](http://grauonline.de/wordpress/?page_id=1951)
