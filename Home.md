@@ -3,3 +3,4 @@
 * [[Timing]]
 * [[Tuning computational costs]]
 * [[Divergence]]
+* [Hardware Time Synchronization](http://grauonline.de/wordpress/?page_id=1951)
